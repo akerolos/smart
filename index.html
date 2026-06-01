@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Watch Product</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <div class="brand">
+                <span class="brand-badge">Pro</span>
+                <div>
+                    <h1 class="logo">Smart Watch</h1>
+                    <p class="tagline">Connected by design.</p>
+                </div>
+            </div>
+
+            <button class="nav-toggle" aria-expanded="false" aria-label="Open navigation menu">
+                <span class="nav-toggle-icon">☰</span>
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#product">Product</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="btn primary" id="buy-now">Buy Now</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-copy fade-reveal">
+                <span class="eyebrow">Professional wearable tech</span>
+                <h2>Build a smarter routine with premium wearable intelligence.</h2>
+                <p>Designed for ambitious users who demand precision tracking, instant notifications, and an elegant aesthetic that works day and night.</p>
+
+                <div class="hero-actions">
+                    <button class="btn primary" id="action-theme">Preview Colors</button>
+                    <button class="btn secondary" id="action-specs">See Specs</button>
+                </div>
+
+                <div class="offer-panel">
+                    <span>Offer ends in</span>
+                    <strong class="countdown" id="countdown">05h 12m 44s</strong>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat">
+                        <strong>24/7</strong>
+                        <span>Health tracking</span>
+                    </div>
+                    <div class="stat">
+                        <strong>95%</strong>
+                        <span>Customer satisfaction</span>
+                    </div>
+                    <div class="stat">
+                        <strong>2ms</strong>
+                        <span>Touch response</span>
+                    </div>
+                </div>
+            </div>
+
+            <figure class="hero-visual fade-reveal">
+                <div class="device-frame">
+                    <img class="device-image" loading="lazy" src="https://images.unsplash.com/photo-1579586337278-3befd40fd17a?q=80&w=600&auto=format&fit=crop" alt="Smart watch product image">
+                </div>
+                <figcaption class="visual-note">Brushed aluminum, curved sapphire glass, premium OLED display.</figcaption>
+            </figure>
+        </section>
+
+        <section class="features" id="features">
+            <div class="section-heading">
+                <p class="section-label">Core advantages</p>
+                <h3>Everything built for modern workflows.</h3>
+            </div>
+
+            <div class="feature-grid">
+                <article class="card fade-reveal">
+                    <span class="feature-icon">⚡</span>
+                    <h4>Fast performance</h4>
+                    <p>Instant notifications, responsive controls, and a UI optimized for every second.</p>
+                </article>
+                <article class="card fade-reveal">
+                    <span class="feature-icon">🧠</span>
+                    <h4>Smart routines</h4>
+                    <p>Adaptive feature sets that learn your schedule and conserve battery intelligently.</p>
+                </article>
+                <article class="card fade-reveal">
+                    <span class="feature-icon">✨</span>
+                    <h4>Premium design</h4>
+                    <p>Minimalist hardware, stunning glass finish, and a lightweight, comfortable fit.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="product" id="product">
+            <div class="product-details fade-reveal">
+                <span class="section-label">Product details</span>
+                <h2>Premium craftsmanship meets intelligent features.</h2>
+                <p>Engineered for daily wear, with long battery life, advanced tracking, and effortless smartphone connectivity.</p>
+
+                <ul class="product-list">
+                    <li>Advanced heart rate + sleep monitoring</li>
+                    <li>Multi-sport activity tracking with GPS</li>
+                    <li>Smart notifications, voice assistant, and mobile sync</li>
+                    <li>Water resistant up to 50 meters</li>
+                </ul>
+
+                <button class="btn primary" id="order-now">Order Your Watch</button>
+            </div>
+
+            <figure class="product-panel fade-reveal">
+                <img class="product-image" loading="lazy" src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?q=80&w=600&auto=format&fit=crop" alt="Smart watch on wrist">
+                <figcaption class="visual-note">A premium lifestyle companion for work, training, and travel.</figcaption>
+            </figure>
+        </section>
+    </main>
+
+    <footer class="footer fade-reveal" id="contact">
+        <p>Trusted by professionals around the world. &copy; 2026 Smart Watch.</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
